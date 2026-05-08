@@ -2,7 +2,7 @@
 
 ---
 
-## Session 1 - 2026-05-07 @ 9:04 AM
+## Session 1 - 2026-05-07
 ### Initial Setup and Design Planning
 
 **Thoughts so far:**
@@ -32,7 +32,7 @@ Good planning session. The math checks out and the algorithm is clear in my head
 
 ---
 
-## Session 2 - 2026-05-07 @ 10:33 AM
+## Session 2 - 2026-05-07
 ### File I/O and Header Structure
 
 **Thoughts so far:**
@@ -64,7 +64,7 @@ Clean session. The I/O layer is the foundation and it's simple. The magic number
 
 ---
 
-## Session 3 - 2026-05-07 @ 12:01 PM
+## Session 3 - 2026-05-07
 ### B-Tree Node Structure and Create Command
 
 **Thoughts so far:**
@@ -100,7 +100,7 @@ Satisfying to see the node layout come together. The fixed-size lists make seria
 
 ---
 
-## Session 4 - 2026-05-07 @ 1:38 PM
+## Session 4 - 2026-05-07
 ### Insert and Split Logic
 
 **Thoughts so far:**
@@ -131,7 +131,7 @@ This session took the longest. Lots of index arithmetic and off-by-one potential
 
 ---
 
-## Session 5 - 2026-05-07 @ 3:02 PM
+## Session 5 - 2026-05-07
 ### Search and Load Commands
 
 **Thoughts so far:**
@@ -156,7 +156,7 @@ Short session, cleanly done. The modular design from earlier sessions paid off h
 
 ---
 
-## Session 6 - 2026-05-07 @ 4:41 PM
+## Session 6 - 2026-05-07
 ### Print and Extract Commands
 
 **Thoughts so far:**
@@ -185,7 +185,7 @@ The generator pattern worked nicely here - btree_inorder is a generator that yie
 
 ---
 
-## Session 7 - 2026-05-07 @ 6:15 PM
+## Session 7 - 2026-05-07
 ### Testing and Final Review
 
 **Thoughts so far:**
